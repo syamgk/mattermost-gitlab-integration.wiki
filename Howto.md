@@ -12,10 +12,10 @@ MATTERMOST_WEBHOOK_URL :  url to mattermost incoming webhook
 
 ## on docker:
 ```
-$ docker run -e MATTERMOST_WEBHOOK_URL=<url> syamgk/mm-gitlab
+$ docker run -e MATTERMOST_WEBHOOK_URL=<url> http://registry.centos.org/mattermost/mattermost-gitlab-integration:latest
 ```
 ## on OpenShift:
 ```
-$ oc new-app -e MATTERMOST_WEBHOOK_URL=ab syamgk/mm-gitlab
+$ oc new-app -e MATTERMOST_WEBHOOK_URL=<url> http://registry.centos.org/mattermost/mattermost-gitlab-integration:latest
 $ oc expose service mm-gitlab
 ```
